@@ -161,4 +161,6 @@ F.addEventListener('submit',function(ev){ev.preventDefault();if(!API)return;
   if(j&&j.ok){F.hidden=true;document.getElementById('ok').hidden=false;document.getElementById('okNome').textContent=d.nome.split(' ')[0];document.getElementById('ok').scrollIntoView({block:'center'})}
   else{E.textContent=(j&&j.erro)||'Não deu para concluir o cadastro. Tente de novo em instantes.';B.disabled=false;B.textContent='Entrar no clube'}
  }).catch(function(){E.textContent='Sem conexão com o clube agora. Tente de novo em instantes ou fale com a loja.';B.disabled=false;B.textContent='Entrar no clube'})});</script>
+<script>/* Contagem de visitas: Cloudflare Web Analytics, sem cookie; só no domínio */
+(function(){try{if(location.hostname.replace(/^www\./,"")!=="clubedoiphone.com.br")return;var s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",JSON.stringify({token:"270703acb96e49b598ba9a461720fdf7"}));document.head.appendChild(s)}catch(e){}})();</script>
 </body></html>
